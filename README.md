@@ -67,11 +67,11 @@ python spam_detector.py
 ```text
 Spam-Email-Detection
 │
-├── spam.csv
-├── spam_detector.py
-├── requirements.txt
 ├── .gitignore
-└── README.md
+├── README.md
+├── requirements.txt
+├── spam.csv
+└── spam_detector.py
 ```
 
 ## Output
